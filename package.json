@@ -1,0 +1,14 @@
+{
+  "name": "docker-web-app",
+  "version": "1.0.0",
+  "description": "Node.js on Docker (port 3000)",
+  "author": "Andreea <andreeapuiu789@yahoo.com>",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
